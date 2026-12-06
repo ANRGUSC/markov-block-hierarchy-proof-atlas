@@ -2,7 +2,7 @@
 
 ## How do I start?
 
-Install the build-proof-atlas skill in your coding agent, or point it to the downloaded SKILL.md. Give it a paper edition and choose one theorem or the whole paper. For example: “Build a proof atlas for this paper. Formalize all stated results, keep conjectures separate, and ask me where to host it.” The agent checks the edition, creates the explorer and dashboard, and finds or installs the pinned Lean tools.
+Install the build-proof-atlas skill in your coding agent, or point it to the downloaded SKILL.md. Give it a paper edition and choose one theorem or the whole paper. For example: “Build a Proof Rosetta site for this paper. Formalize all stated results, keep conjectures separate, and ask me where to host it.” The agent checks the edition, creates the explorer and dashboard, and finds or installs the pinned Lean tools.
 
 ## Where should I look first?
 
