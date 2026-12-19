@@ -54,3 +54,7 @@ The preview opens the explorer and the dashboard and updates them as records cha
 To recheck all ten numbered results in one build, run `python tools/proof-atlas/scripts/check_lean.py lean --logs evidence --target BlockHierarchy.PaperRelease`. The helper locates or provisions the pinned toolchain. Once its dependencies are available locally, use `--offline`. The website build reuses the selected recorded evidence. New mathematical results require a new Lean check.
 
 The paper-specific records are in `project.json`, `reader.json`, `companion/`, and `lean/`. A portable renderer snapshot is included in `tools/proof-atlas/`; bundled third-party notices accompany its assets.
+
+## Contributing
+
+We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
